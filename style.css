@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #121212;
+}
+
+.calculator {
+  background: #1f1f1f;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  width: 300px;
+}
+
+#display {
+  width: 100%;
+  height: 60px;
+  margin-bottom: 15px;
+  font-size: 2rem;
+  text-align: right;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #2b2b2b;
+  color: #ffb347;
+  outline: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  height: 60px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  background: #333;
+  color: #ffb347;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Hover and Active Effects */
+button:hover {
+  background: #ffb347;
+  color: #121212;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Zero Button Spans Two Columns */
+.zero {
+  grid-column: span 2;
+}
+
+/* Operator Buttons */
+.operator {
+  background: #ff8c42;
+  color: #121212;
+}
+
+.operator:hover {
+  background: #ffa75e;
+}
+
+/* Clear and Delete Buttons */
+.control {
+  background: #e63946;
+  color: #fff;
+}
+
+.control:hover {
+  background: #ff4d5a;
+}
